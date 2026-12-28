@@ -1,1 +1,17 @@
 .env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+test-results/
+playwright-report/
+.wrangler/
+supabase/.temp/
+supabase/.branches/
+*.dump
+*.backup
+*.log
+*.tsbuildinfo
+.tmp/
+.DS_Store
